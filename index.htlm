@@ -1,0 +1,566 @@
+{
+  "skin": "surge",
+  "activeTab": "semana",
+  "activeMonth": 0,
+  "activeWeek": 1,
+  "habits": [
+    {
+      "id": "h01",
+      "name": "Gimnasio",
+      "category": "Físico",
+      "target": 3
+    },
+    {
+      "id": "h02",
+      "name": "Cardio",
+      "category": "Físico",
+      "target": 2
+    },
+    {
+      "id": "h03",
+      "name": "Correr",
+      "category": "Físico",
+      "target": 2
+    },
+    {
+      "id": "h04",
+      "name": "Estudiar",
+      "category": "Estudio",
+      "target": 6
+    },
+    {
+      "id": "h05",
+      "name": "Leer interés",
+      "category": "Cultura",
+      "target": 2
+    },
+    {
+      "id": "h06",
+      "name": "Anime",
+      "category": "Cine/Música",
+      "target": 1
+    },
+    {
+      "id": "h07",
+      "name": "Película",
+      "category": "Cine/Música",
+      "target": 1
+    },
+    {
+      "id": "h08",
+      "name": "Inv. un tema",
+      "category": "Cultura",
+      "target": 1
+    },
+    {
+      "id": "h09",
+      "name": "Skincare D",
+      "category": "Autocuidado",
+      "target": 7
+    },
+    {
+      "id": "h10",
+      "name": "Skincare N",
+      "category": "Autocuidado",
+      "target": 7
+    },
+    {
+      "id": "h11",
+      "name": "Dientes D",
+      "category": "Autocuidado",
+      "target": 7
+    },
+    {
+      "id": "h12",
+      "name": "Dientes N",
+      "category": "Autocuidado",
+      "target": 7
+    },
+    {
+      "id": "h13",
+      "name": "Guitarra",
+      "category": "Creatividad",
+      "target": 5
+    },
+    {
+      "id": "h14",
+      "name": "Dibujo",
+      "category": "Creatividad",
+      "target": 1
+    },
+    {
+      "id": "h15",
+      "name": "2L H2O",
+      "category": "Autocuidado",
+      "target": 7
+    }
+  ],
+  "weeks": {
+    "m0-w1": {
+      "dateRange": "",
+      "objectives": [
+        {
+          "id": "id_onbakou",
+          "text": "",
+          "done": false
+        },
+        {
+          "id": "id_ht6eoyj",
+          "text": "",
+          "done": false
+        },
+        {
+          "id": "id_zj2i12h",
+          "text": "",
+          "done": false
+        }
+      ],
+      "checks": {
+        "h01": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h02": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h03": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h04": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h05": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h06": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h07": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h08": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h09": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h10": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h11": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h12": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h13": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h14": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "h15": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "expenses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expenseNotes": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "extra": ""
+    }
+  },
+  "months": {
+    "0": {
+      "goals": [
+        {
+          "id": "id_21b7g4h",
+          "text": "Estudiar Fisio 24hs semanal",
+          "done": false
+        },
+        {
+          "id": "id_jgv5q7y",
+          "text": "Ir 3 días al gym x semana",
+          "done": false
+        },
+        {
+          "id": "id_61netyl",
+          "text": "Correr 2 veces x semana",
+          "done": false
+        },
+        {
+          "id": "id_e3vyubv",
+          "text": "Ver 1 anime corto",
+          "done": false
+        },
+        {
+          "id": "id_sglfg50",
+          "text": "Tomar agua!",
+          "done": false
+        }
+      ],
+      "reading": {
+        "theme": "",
+        "items": [],
+        "notes": ""
+      },
+      "reflection": ""
+    },
+    "1": {
+      "goals": [
+        {
+          "id": "id_n1mm0dr",
+          "text": "Rendir Fisio, Cirugía, Semio",
+          "done": false
+        },
+        {
+          "id": "id_kj9e2kc",
+          "text": "Seguir en gym",
+          "done": false
+        },
+        {
+          "id": "id_ip4v062",
+          "text": "Correr tmb.",
+          "done": false
+        },
+        {
+          "id": "id_nma0bow",
+          "text": "Ver anime",
+          "done": false
+        },
+        {
+          "id": "id_td9gyyi",
+          "text": "Lectura temática: Moda",
+          "done": false
+        }
+      ],
+      "reading": {
+        "theme": "Moda",
+        "items": [
+          {
+            "id": "id_em4mnn2",
+            "text": "Historia de la moda y movimientos del siglo XX",
+            "type": "Libro",
+            "done": false
+          },
+          {
+            "id": "id_rlly8bi",
+            "text": "Artículo: diseño editorial y estilismo",
+            "type": "Artículo",
+            "done": false
+          }
+        ],
+        "notes": ""
+      },
+      "reflection": ""
+    },
+    "2": {
+      "goals": [],
+      "reading": {
+        "theme": "",
+        "items": [],
+        "notes": ""
+      },
+      "reflection": ""
+    },
+    "3": {
+      "goals": [],
+      "reading": {
+        "theme": "",
+        "items": [],
+        "notes": ""
+      },
+      "reflection": ""
+    },
+    "4": {
+      "goals": [],
+      "reading": {
+        "theme": "",
+        "items": [],
+        "notes": ""
+      },
+      "reflection": ""
+    },
+    "5": {
+      "goals": [],
+      "reading": {
+        "theme": "",
+        "items": [],
+        "notes": ""
+      },
+      "reflection": ""
+    },
+    "6": {
+      "goals": [],
+      "reading": {
+        "theme": "",
+        "items": [],
+        "notes": ""
+      },
+      "reflection": ""
+    },
+    "7": {
+      "goals": [],
+      "reading": {
+        "theme": "",
+        "items": [],
+        "notes": ""
+      },
+      "reflection": ""
+    },
+    "8": {
+      "goals": [],
+      "reading": {
+        "theme": "",
+        "items": [],
+        "notes": ""
+      },
+      "reflection": ""
+    },
+    "9": {
+      "goals": [],
+      "reading": {
+        "theme": "",
+        "items": [],
+        "notes": ""
+      },
+      "reflection": ""
+    },
+    "10": {
+      "goals": [],
+      "reading": {
+        "theme": "",
+        "items": [],
+        "notes": ""
+      },
+      "reflection": ""
+    },
+    "11": {
+      "goals": [],
+      "reading": {
+        "theme": "",
+        "items": [],
+        "notes": ""
+      },
+      "reflection": ""
+    }
+  },
+  "ideas": [
+    {
+      "id": "id_d1u8leh",
+      "text": "Armar playlist de discos clásicos para el mes",
+      "category": "Meta",
+      "targetMonth": 2
+    },
+    {
+      "id": "id_4j6krlg",
+      "text": "Elegir tema de lectura para Marzo",
+      "category": "Lectura",
+      "targetMonth": 2
+    }
+  ],
+  "harada": [
+    [
+      "Rendir las materias planeadas",
+      "Al día con las materias",
+      "Estudiar mínimo 2hs x día",
+      "Ir al gym mínimo 3 veces x sem",
+      "Hacer cardio 2 x sem.",
+      "Llegar a los 12km corriendo",
+      "Cumplir con rutina skin",
+      "Eliminar granitos espalda",
+      "Protector solar"
+    ],
+    [
+      "Rendir Farmaco en noviembre",
+      "Avanzar",
+      "No faltar xd.",
+      "Hacer hockey",
+      "Físico",
+      "Flexibilidad",
+      "Depilarme / Dientes!",
+      "Bienestar",
+      "Arreglarme más"
+    ],
+    [
+      "",
+      "",
+      "",
+      "Estar cómoda c/ ropa",
+      "",
+      "",
+      "No tanto TikTok",
+      "Volver a mi estilo",
+      "Tomar + agua"
+    ],
+    [
+      "Leer al menos 2 veces x sem",
+      "Aprender algo de historia",
+      "Conocer algo de moda",
+      "ESTUDIO",
+      "DESARROLLO FÍSICO",
+      "AUTOCUIDADO Y BIENESTAR",
+      "Guitarra! 1hs x día",
+      "Dibujar 1 x sem",
+      "Tatuar?"
+    ],
+    [
+      "",
+      "Leer",
+      "",
+      "CULTURA Y LECTURA",
+      "2027",
+      "CREATIVIDAD Y DESARROLLO ARTÍSTICO",
+      "",
+      "Creatividad",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "MÚSICA Y CINE",
+      "RELACIONES",
+      "ORGANIZACIÓN",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Ver 1 cap de anime x semana",
+      "Ver 1 película x sem (clásica)",
+      "Conocer directores",
+      "Juntarme c/ mis amigas 1 x mes",
+      "Familia (ver a mis abuelos) 1 x mes",
+      "1 salida c/ Bray al mes",
+      "Cumplir mínimo 2 cosas de c/u",
+      "Ocupar calendario",
+      "Planificar semana"
+    ],
+    [
+      "Escuchar 1 álbum nuevo x mes",
+      "Cine",
+      "Descubrir 1 nuevo artista x mes",
+      "",
+      "Relaciones",
+      "",
+      "Objetivos mensuales",
+      "ORG.",
+      "Adm. plata"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ]
+}
